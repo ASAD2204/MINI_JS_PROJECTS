@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator App</title>
+  <link rel="stylesheet" href="../styles/shared.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <a class="back-link" href="../index.html">Back to hub</a>
+    <section class="card">
+      <p class="label">Mini App 4</p>
+      <h1>Calculator</h1>
+      <p class="subtitle">Use two numbers, see a running history, and calculate with Enter.</p>
+      <div class="pill-row">
+        <span class="pill">Last result: <strong id="last-result">--</strong></span>
+        <span class="pill">History entries: <strong id="history-count">0</strong></span>
+      </div>
+
+      <div class="calculator">
+        <div class="number-panel">
+          <label for="first-number">First number</label>
+          <input id="first-number" type="text" inputmode="decimal" placeholder="0" readonly />
+          <div class="digit-pad" data-target="first-number" aria-label="First number keypad"></div>
+        </div>
+
+        <div class="operation-panel">
+          <label for="operation">Operation</label>
+          <select id="operation">
+            <option value="add">Add</option>
+            <option value="subtract">Subtract</option>
+            <option value="multiply">Multiply</option>
+            <option value="divide">Divide</option>
+          </select>
+          <div class="operator-preview" aria-hidden="true">+</div>
+        </div>
+
+        <div class="number-panel">
+          <label for="second-number">Second number</label>
+          <input id="second-number" type="text" inputmode="decimal" placeholder="0" readonly />
+          <div class="digit-pad" data-target="second-number" aria-label="Second number keypad"></div>
+        </div>
+      </div>
+
+      <div class="calc-actions">
+        <button id="calculate-btn" class="primary-btn" type="button">Calculate</button>
+        <button id="clear-calc" class="secondary-btn" type="button">Clear</button>
+      </div>
+      <div id="calc-result" class="result" aria-live="polite"></div>
+      <div class="history-box">
+        <div class="history-head">
+          <span>Calculation history</span>
+          <button id="clear-history" class="icon-btn small" type="button">Clear</button>
+        </div>
+        <ul id="calc-history" class="history-list"></ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

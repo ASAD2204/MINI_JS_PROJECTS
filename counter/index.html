@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter App</title>
+  <link rel="stylesheet" href="../styles/shared.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <a class="back-link" href="../index.html">Back to hub</a>
+    <section class="card">
+      <p class="label">Mini App 1</p>
+      <h1>Counter</h1>
+      <p class="subtitle">Track a number with faster controls and a visible action log.</p>
+      <div class="pill-row" aria-label="Counter stats">
+        <span class="pill">Step size: <strong id="step-size-label">1</strong></span>
+        <span class="pill">Last action: <strong id="last-action">Ready</strong></span>
+      </div>
+      <div class="value" id="count">0</div>
+      <div class="step-controls" aria-label="Change step size">
+        <button id="step-down" class="icon-btn" type="button">- Step</button>
+        <button id="step-up" class="icon-btn" type="button">+ Step</button>
+      </div>
+      <div class="controls">
+        <button id="decrease" class="secondary-btn" type="button">-1</button>
+        <button id="reset" class="secondary-btn" type="button">Reset</button>
+        <button id="increase" class="primary-btn" type="button">+1</button>
+      </div>
+      <div class="history-box">
+        <div class="history-head">
+          <span>Recent actions</span>
+          <button id="clear-history" class="icon-btn small" type="button">Clear</button>
+        </div>
+        <ul id="history-list" class="history-list"></ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
